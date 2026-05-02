@@ -1,3 +1,4 @@
+// CoreConcepts renders the list of React concepts from the data file
 import { CORE_CONCEPTS } from '../data.js';
 function CoreConcept({ image, title, description }) {
   return (
