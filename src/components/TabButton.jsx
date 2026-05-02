@@ -1,3 +1,4 @@
+// TabButton forwards click events and other props to the button element
 export default function TabButton({ children, isSelected, ...props }) {
   return (
     <li>

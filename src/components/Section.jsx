@@ -1,3 +1,4 @@
+// Section forwards extra props like id to the section element
 export default function Section({ title, children, ...props }) {
   return (
     <section {...props}>
