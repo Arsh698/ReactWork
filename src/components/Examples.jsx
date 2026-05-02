@@ -1,3 +1,4 @@
+// Examples handles tab selection and displays the selected example content
 import { useState } from 'react';
 import { EXAMPLES } from '../data.js';
 import Section from './Section.jsx';
