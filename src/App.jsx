@@ -1,5 +1,13 @@
-import Question5 from './questions/Question5.jsx';
+import CoreConcepts from './components/CoreConcepts.jsx';
+import Examples from './components/Examples.jsx';
 
-export default function App() {
-  return <Question5 />;
+function App() {
+  return (
+    <main>
+      <CoreConcepts />
+      <Examples />
+    </main>
+  );
 }
+
+export default App;

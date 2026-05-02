@@ -112,3 +112,12 @@ code {
 .active {
   color: red;
 }
+#core-concepts ul {
+  list-style: none;
+  padding: 0;
+}
+
+#examples menu {
+  list-style: none;
+  padding: 0;
+}
